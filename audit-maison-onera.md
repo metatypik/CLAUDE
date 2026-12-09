@@ -76,8 +76,8 @@ La cliente ne sait pas si elle achète à une marque ou à un revendeur : ce flo
 
 ### 2.4 Preuve sociale
 *Mis à jour : Judge.me est l'outil retenu (Reviews.io est payant).*
-- Seulement **6 avis (Glam Cat) et 2 avis (Rêveuse)**. La section avis n'apparaît pas dans le rendu de la fiche **(à vérifier)** : contrôler que le widget Judge.me « Avis » est bien ajouté au template produit, pas seulement les étoiles.
-- **Judge.me** : importer les 4 avis en attente, activer la demande d'avis automatique après livraison (J+21, le temps de voir les premiers effets), et vérifier l'option des **rich snippets Google** dans les réglages Judge.me (étoiles dans Google). Mettre à jour vos notes internes, qui mentionnent encore Reviews.io.
+- Seulement **6 avis (Glam Cat) et 2 avis (Rêveuse)**. Le bloc « Avis clients » Judge.me est bien présent sur la fiche (vérifié le 9/12 dans l'aperçu du thème).
+- **Judge.me** : la demande d'avis après livraison est déjà gérée par Klaviyo. Vérifier l'option des **rich snippets Google** dans les réglages Judge.me (étoiles dans Google). Mettre à jour vos notes internes, qui mentionnent encore Reviews.io.
 - **Vidéos Marie Claire** : elles sont bien sur l'accueil, c'est très bien. Mais une grande partie des visiteurs arrive **directement sur la fiche produit** (Google, publicités, liens Instagram) sans passer par l'accueil. Réutiliser **une** vidéo courte, ou une vignette « Testé par Les Testeuses — Marie Claire » qui ouvre la vidéo, juste sous le bouton d'achat des deux masques.
 
 - La bande « Vu et testé dans » ne contient que des logos Marie Claire répétés : avec un seul média, mieux vaut un bloc citation unique plutôt qu'un carrousel qui montre le manque.
