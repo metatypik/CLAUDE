@@ -22,11 +22,11 @@
 | 1 | **Réparer le robots.txt** (retours à la ligne manquants → tout le bloc `User-agent: *` est ignoré par les robots) | SEO tech | Élevé | 15 min |
 | 2 | **Ajouter le schéma `Product`** (prix, stock, avis, marque) sur les 12 fiches produits : il n'y en a **aucun** aujourd'hui | SEO/GEO | Très élevé | 1 h |
 | 3 | **Supprimer le compte à rebours « Offre valable encore 15:00 »** de l'upsell post-ajout (fausse urgence, risque DGCCRF, anti-luxe) | Conversion/Légal | Élevé | 10 min |
-| 4 | **Revoir la politique de prix barrés permanents** (-30 % / -35 % toute l'année sur 249 €) : dévalorise le luxe et expose à la règle « prix de référence = plus bas prix des 30 derniers jours » | Marque/Légal | Très élevé | Décision |
-| 5 | **Repositionner le discours « concept store / haute sélection »** vers « maison française » : aujourd'hui le site se présente comme un revendeur | Marque | Très élevé | 2 h |
-| 6 | **Rendre visibles avis + vidéos Marie Claire sur les fiches masques** (6 et 2 avis seulement, Judge.me toujours installé alors que Reviews.io a été choisi) | Conversion | Élevé | 2 h |
+| 4 | **Encadrer la promo de Noël** : afficher la date de fin, vérifier que 249 € était bien le prix des 30 jours précédents, retirer tous les prix barrés le 25/12 | Marque/Légal | Élevé | 30 min |
+| 5 | **Clarifier le positionnement** : le site hésite entre « marque qui crée » et « concept store qui revend ». Assumer la maison qui sélectionne, crée le rituel et distribue en exclusivité en France | Marque | Très élevé | 2 h |
+| 6 | **Avis Judge.me + vidéo Marie Claire aussi sur les fiches masques** (6 et 2 avis seulement ; la vidéo n'est que sur l'accueil, alors que beaucoup de visiteurs arrivent directement sur la fiche) | Conversion | Élevé | 2 h |
 | 7 | **Barre d'achat collante sur mobile** (sur la fiche produit, le 1er écran mobile n'affiche que la photo : ni prix, ni bouton) | UX mobile | Élevé | 1 h |
-| 8 | **Différencier Glam Cat et La Rêveuse** (contenu identique à 99 % → cannibalisation SEO et indécision ; prix différents sans explication) | SEO/Conversion | Élevé | 3 h |
+| 8 | **Différencier Glam Cat et La Rêveuse** (contenu identique à 99 % → cannibalisation SEO) et **expliquer l'écart de prix par la rareté du Glam Cat** (badge « Édition rare ») | SEO/Conversion | Élevé | 3 h |
 | 9 | **Page À propos à reconstruire** (177 mots, aucune image, pas d'histoire) et lien « LA MAISON » du menu qui pointe vers l'accueil | Marque/E-E-A-T | Élevé | 3 h |
 | 10 | **Harmoniser les incohérences** : retours gratuits (fiche = FR/BE/CH/LU, CGV = France seule), norme EN 62471 (exigée dans la FAQ, absente de la fiche), longueurs d'onde (460 vs 465 nm, 520 vs 525 nm) | Confiance | Moyen | 1 h |
 
@@ -35,24 +35,34 @@
 ## 2. Constats transverses
 
 ### 2.1 Positionnement de marque (le sujet n° 1)
-Le site se présente comme une **marque française** dans le texte, mais plusieurs signaux disent le contraire :
-- Sur-titre de l'accueil : **« Haute Sélection Beauté »** (répété 2 fois).
-- Pied de page : **« Concept store de l'esthétique d'exception. Une sélection exigeante… »**
-- Méta-description de l'À propos : **« une sélection experte de technologies bien-être »**.
-- Recherche de la collection : placeholder **« Produit, marque, actif… »** (évoque une boutique multi-marques).
-- Texte de l'accueil : « Chaque produit est **sélectionné** avec exigence ».
+*Mis à jour après vos précisions : Maison Onëra sélectionne et distribue en exclusivité en France des produits fabriqués à l'étranger, dont elle ne peut pas changer les noms.*
 
-→ Pour une cliente 35-50 ans qui paie 249 €, « sélection » sonne comme « revendeur » : la valeur perçue et la légitimité baissent. **Remplacer par un vocabulaire de maison créatrice** : « Maison française de beauté par la lumière », « Nos créations », « Conçu par Maison Onëra ».
+Le modèle « maison qui sélectionne » est **légitime et peut être très premium**. Le problème n'est pas le mot « sélection », c'est que **le site hésite entre deux discours** :
+- d'un côté « Maison française », « ONËRA **imagine** des rituels », des produits nommés « Masque LED ONËRA », ce qui laisse penser que vous les créez ;
+- de l'autre « Haute Sélection Beauté », « Concept store de l'esthétique d'exception », « une sélection experte de technologies bien-être », et une recherche « Produit, marque, actif… » qui évoque une boutique multi-marques.
+
+La cliente ne sait pas si elle achète à une marque ou à un revendeur : ce flou coûte plus de confiance que la vérité.
+
+→ **Assumer clairement le rôle de maison qui sélectionne, crée le rituel et conseille** (sur le modèle d'un éditeur ou d'une parfumerie de niche) :
+- Formule de positionnement : « Maison française de rituels de beauté. Nous sélectionnons, testons et distribuons en exclusivité en France des soins et technologies d'exception, réunis dans un seul rituel. »
+- **Ce qui est réellement à vous** et doit être mis en avant : le **Rituel Onëra** (Prep · Light · Treat · Repair · Seal), la **sélection** (critères, tests, normes contrôlées), le **conseil**, le **service client en France**, la **garantie 2 ans**, l'**exclusivité France**.
+- Faire de l'exclusivité un argument : « Distribution exclusive en France de la gamme Pearl, soins à l'eau thermale de Budapest ».
+- Remplacer « Concept store » (qui fait boutique généraliste) par « Maison » ; garder « sélection » mais avec ses critères (« sélectionné pour… »).
+- **À éviter absolument** : « conçu en France », « fabriqué en France », « nos créations », « notre laboratoire ». Ce serait trompeur, et les IA comme les journalistes vérifient. « Maison française » reste exact : l'entreprise est française.
+- Cette transparence sert aussi le GEO : les IA citent plus volontiers une source claire et factuelle (« Maison Onëra, distributeur exclusif en France de… ») qu'un discours flou.
 
 **Nom de marque incohérent** : ONËRA, Onëra, ONERA, Maison ONËRA, Maison Onëra. Pour Google *et* pour les IA (GEO), une entité = un nom. Recommandation : **« Maison Onëra »** partout (titres, `<title>`, schéma Organization, vendor Shopify), « ONËRA » réservé au logo.
 
 **Édition Homme** (huile à barbe au CBD, mousse au maté) dans le menu principal sous « Les Soins » : dilue le message auprès de la cœur de cible féminine. À garder, mais en entrée secondaire (bloc « Pour lui / À offrir ») plutôt qu'au même niveau que la gamme Pearl.
 
 ### 2.2 Prix & promotions
-- Masques affichés **174,30 € (-30 %)** et **161,85 € (-35 %)** au lieu de 249 €, sur l'accueil, la collection et la fiche. Des prix « à virgule » de type déstockage ne collent pas avec un positionnement luxe.
-- **Risque légal** : en France (art. L112-1-1 Code conso, directive Omnibus), le prix barré doit être le prix le plus bas pratiqué dans les 30 jours précédents. Un prix barré permanent à 249 € est contestable.
-- Pourquoi La Rêveuse est-elle moins chère que le Glam Cat alors que la technologie est identique ? Rien ne l'explique → doute.
-- **Recommandation** : prix rond et assumé (ex. 199 € ou 219 € toute l'année), et des promotions **datées** et rares (Noël, Fête des mères, lancement) avec une vraie mécanique (coffret offert, Pearl offerte) plutôt qu'une remise en %.
+*Mis à jour : les remises sont une opération de Noël, retirées ensuite. Le Glam Cat est plus rare que La Rêveuse.*
+- **Une remise temporaire de Noël, c'est très bien.** Pour qu'elle soit légale et serve la marque :
+  - le prix barré (249 €) doit être le **prix le plus bas pratiqué dans les 30 jours avant le début de la promotion** (art. L112-1-1 Code conso) : si le masque était bien à 249 € avant le lancement de l'offre, vous êtes en règle ;
+  - **affichez la date de fin** : « Offre de Noël jusqu'au 24 décembre ». C'est une urgence réelle et honnête (l'inverse du minuteur de 15 minutes) et cela montre que le prix normal reste 249 € ;
+  - **le 25 décembre**, retirez les prix barrés partout : fiches, collections, accueil, et aussi sur les Pearl (-10 % à -20 %), le coffret et le flux Google.
+- **Écart de prix Glam Cat / La Rêveuse** : la rareté du Glam Cat l'explique. Il faut maintenant **le dire** : badge « Édition rare » ou « Série limitée » sur le Glam Cat, et une phrase sur la fiche (« Le Glam Cat est produit en petites séries… »). Si le stock est vraiment bas, « Plus que X exemplaires » est permis **à condition que ce soit vrai**.
+- Les prix à centimes (174,30 €, 161,85 €) font calcul de remise. Pour une prochaine opération, préférez des prix ronds (179 €, 169 €) ou une mécanique sans pourcentage (coffret Pearl offert).
 - Format du prix : **« €174,30 » → « 174,30 € »** (format français, réglage de la langue/devise dans Shopify).
 
 ### 2.3 Tunnel de vente
@@ -60,14 +70,16 @@ Le site se présente comme une **marque française** dans le texte, mais plusieu
 2. **Fiche produit** : bonne structure, mais sur mobile le prix et le bouton sont sous la ligne de flottaison → ajouter une **barre d'achat collante** (« Glam Cat · 249 € · Ajouter au panier »).
 3. **Ajout au panier** : la fenêtre d'upsell (Coffret Rituel à 56 €) est une bonne idée commerciale, mais le **minuteur « Offre valable encore 15:00 »** est un dark pattern (pratique commerciale trompeuse s'il se relance à chaque visite), et c'est incompatible avec le luxe. Garder l'offre, enlever le minuteur, formuler : « Complétez votre rituel : le coffret Pearl à 56 € au lieu de 65 €, seulement avec votre masque ».
 4. **Panier vide** : propose seulement « Découvrir la boutique ». Ajouter les 2 masques + le coffret.
-5. **Retours** : la fiche indique « le masque est repris **non ouvert** ». À 249 €, c'est le premier frein à l'achat en ligne. L'exception d'hygiène (art. L221-28) pour un masque LED est juridiquement discutable : à faire valider. Option conversion forte : **« Satisfaite ou remboursée 30 jours »** avec un protège-visage jetable fourni.
+5. **Retours** : la fiche indique « le masque est repris **non ouvert** ». À 249 €, c'est le premier frein à l'achat en ligne. L'exception d'hygiène (art. L221-28) pour un masque LED est juridiquement discutable : à faire valider. Ce point ne gêne pas les robots de Google ; il compte pour la conversion et pour Google Merchant Center, où la politique de retour déclarée doit être identique à celle du site. Option conversion forte : **« Satisfaite ou remboursée 30 jours »** avec un protège-visage jetable fourni.
 6. **Sélecteur de pays** : il propose l'Allemagne, l'Espagne, l'Italie, la Pologne, les Pays-Bas, le Portugal et Monaco, alors que la politique de livraison ne couvre que FR/BE/CH/LU et que le site est uniquement en français → soit retirer ces pays, soit préciser délais et frais.
 7. **Noël** : le bandeau « Offrez-le pour Noël, expédié sous 24h » est excellent. Ajouter **une date limite** (« Commandez avant le 19/12 pour une livraison avant Noël ») et une option **carte cadeau / emballage cadeau**.
 
 ### 2.4 Preuve sociale
-- Seulement **6 avis (Glam Cat) et 2 avis (Rêveuse)**, et la section avis n'apparaît pas dans le rendu de la fiche **(à vérifier)**.
-- **Judge.me est toujours installé** dans le thème alors que Reviews.io a été retenu → choisir un seul outil (deux scripts ralentissent aussi le site).
-- Les vidéos Marie Claire ne sont que sur l'accueil : **les placer sur la fiche produit**, juste sous le bouton d'achat (« Testé par Les Testeuses Marie Claire »).
+*Mis à jour : Judge.me est l'outil retenu (Reviews.io est payant).*
+- Seulement **6 avis (Glam Cat) et 2 avis (Rêveuse)**. La section avis n'apparaît pas dans le rendu de la fiche **(à vérifier)** : contrôler que le widget Judge.me « Avis » est bien ajouté au template produit, pas seulement les étoiles.
+- **Judge.me** : importer les 4 avis en attente, activer la demande d'avis automatique après livraison (J+21, le temps de voir les premiers effets), et vérifier l'option des **rich snippets Google** dans les réglages Judge.me (étoiles dans Google). Mettre à jour vos notes internes, qui mentionnent encore Reviews.io.
+- **Vidéos Marie Claire** : elles sont bien sur l'accueil, c'est très bien. Mais une grande partie des visiteurs arrive **directement sur la fiche produit** (Google, publicités, liens Instagram) sans passer par l'accueil. Réutiliser **une** vidéo courte, ou une vignette « Testé par Les Testeuses — Marie Claire » qui ouvre la vidéo, juste sous le bouton d'achat des deux masques.
+
 - La bande « Vu et testé dans » ne contient que des logos Marie Claire répétés : avec un seul média, mieux vaut un bloc citation unique plutôt qu'un carrousel qui montre le manque.
 - Ajouter des **avant/après** (même UGC) et une durée d'usage (« après 6 semaines, 4 séances/semaine »).
 
@@ -127,7 +139,7 @@ Le site se présente comme une **marque française** dans le texte, mais plusieu
 - **« Technologie professionnelle 3 longueurs d'onde + infrarouge »** alors que toute la communication parle de **7 couleurs** : le visiteur peut croire à une contradiction. → « 7 programmes de lumière · 3 longueurs d'onde + infrarouge 850 nm ».
 - « Résultats visibles dès 4 semaines » : bon, à rapprocher d'un avis client.
 - **Ordre conseillé sous le bouton** : 1) vidéo Marie Claire 30 s, 2) avis clientes, 3) « Pourquoi Onëra » (design, rituel, garantie 2 ans, conçu en France ?), 4) tableau des lumières, 5) caractéristiques techniques, 6) FAQ produit (5 questions : contre-indications, peau sensible, durée de batterie, yeux, différence avec un institut).
-- **Différencier les deux fiches** (anti-duplication) : titre, méta-description, paragraphe d'ouverture, photos et storytelling propres à chacune (Glam Cat = audace, soirée, objet statement ; La Rêveuse = douceur, floral, cocon).
+- **Différencier les deux fiches** (anti-duplication) : titre, méta-description, paragraphe d'ouverture, photos et storytelling propres à chacune (Glam Cat = **édition rare**, audace, objet statement noir et or ; La Rêveuse = douceur, floral, cocon parme). Vous ne pouvez pas renommer les produits, mais le texte de la fiche, la méta-description et le title SEO sont à vous.
 - Corriger les incohérences de longueurs d'onde (bleu 465 nm vs 460 nm dans les combinaisons ; vert 525 vs 520).
 - Ajouter **EN 62471** si certifié, et préciser « Non dispositif médical ».
 - Retours : harmoniser avec les CGV et clarifier (ou assouplir) la clause « non ouvert ».
@@ -210,14 +222,14 @@ Le site se présente comme une **marque française** dans le texte, mais plusieu
 - [ ] Retirer le minuteur de l'upsell
 - [ ] Ajouter la date limite Noël dans le bandeau + option cadeau
 - [ ] Ajouter le schéma Product
-- [ ] Vidéo Marie Claire + avis sur les fiches masques ; désinstaller l'outil d'avis non retenu
+- [ ] Vidéo Marie Claire + widget d'avis Judge.me sur les fiches masques ; importer les 4 avis en attente ; date de fin de l'offre de Noël affichée
 - [ ] Barre d'achat collante mobile
 - [ ] Bouton hero → « Découvrir les masques »
 - [ ] Harmoniser retours / EN 62471 / longueurs d'onde ; « l'équipe » → « Maison Onëra »
 
 **Janvier**
-- [ ] Décision prix : prix rond assumé, fin des prix barrés permanents (après les soldes)
-- [ ] Réécriture « sélection / concept store » → « maison française »
+- [ ] 25/12 : retirer tous les prix barrés (masques, Pearl, coffret, flux Google)
+- [ ] Clarifier le positionnement : maison qui sélectionne + Rituel Onëra + exclusivité France (sans « conçu/fabriqué en France »)
 - [ ] Nouvelle page À propos + lien « LA MAISON »
 - [ ] Différenciation Glam Cat / Rêveuse + comparatif sur la collection
 - [ ] Renommer `/collections/frontpage` (avec redirection 301)
