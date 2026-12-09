@@ -138,7 +138,7 @@ La cliente ne sait pas si elle achète à une marque ou à un revendeur : ce flo
 - **Sur-titre** « Masque LED luminotherapie visage - ONËRA » : accent manquant sur « luminothérapie ».
 - **« Technologie professionnelle 3 longueurs d'onde + infrarouge »** alors que toute la communication parle de **7 couleurs** : le visiteur peut croire à une contradiction. → « 7 programmes de lumière · 3 longueurs d'onde + infrarouge 850 nm ».
 - « Résultats visibles dès 4 semaines » : bon, à rapprocher d'un avis client.
-- **Ordre conseillé sous le bouton** : 1) vidéo Marie Claire 30 s, 2) avis clientes, 3) « Pourquoi Onëra » (design, rituel, garantie 2 ans, conçu en France ?), 4) tableau des lumières, 5) caractéristiques techniques, 6) FAQ produit (5 questions : contre-indications, peau sensible, durée de batterie, yeux, différence avec un institut).
+- **Ordre conseillé sous le bouton** : 1) vidéo Marie Claire 30 s, 2) avis clientes, 3) « Pourquoi Onëra » (design, rituel, garantie 2 ans, service client en France, exclusivité France), 4) tableau des lumières, 5) caractéristiques techniques, 6) FAQ produit (5 questions : contre-indications, peau sensible, durée de batterie, yeux, différence avec un institut).
 - **Différencier les deux fiches** (anti-duplication) : titre, méta-description, paragraphe d'ouverture, photos et storytelling propres à chacune (Glam Cat = **édition rare**, audace, objet statement noir et or ; La Rêveuse = douceur, floral, cocon parme). Vous ne pouvez pas renommer les produits, mais le texte de la fiche, la méta-description et le title SEO sont à vous.
 - Corriger les incohérences de longueurs d'onde (bleu 465 nm vs 460 nm dans les combinaisons ; vert 525 vs 520).
 - Ajouter **EN 62471** si certifié, et préciser « Non dispositif médical ».
@@ -171,7 +171,7 @@ La cliente ne sait pas si elle achète à une marque ou à un revendeur : ce flo
 - 177 mots, aucune image, H1 « A propos » (accent manquant sur le « À »), aucun H2.
 - Le lien de menu **« LA MAISON » pointe vers l'accueil**, pas vers cette page.
 - Le très bel article « Pourquoi j'ai créé Maison Onëra » n'est pas relié.
-- → Reconstruire : manifeste (« La lumière se révèle »), histoire de la création (le voyage, la découverte), les 5 piliers, le savoir-faire (conception, contrôle qualité, normes), photo de l'atelier/des mains/du rituel, lien vers l'article fondateur. C'est aussi le signal **E-E-A-T** principal pour Google et les IA.
+- → Reconstruire : manifeste (« La lumière se révèle »), histoire de la création (le voyage, la découverte), les 5 piliers, la méthode de sélection (critères, tests, normes vérifiées, exclusivité France), photos des mains et du rituel, lien vers l'article fondateur. C'est aussi le signal **E-E-A-T** principal pour Google et les IA.
 
 ### 4.9 FAQ `/pages/faq`
 - 1 544 mots, schéma FAQPage présent : très bien.
