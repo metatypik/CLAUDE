@@ -26,7 +26,7 @@
 | 5 | **Clarifier le positionnement** : le site hésite entre « marque qui crée » et « concept store qui revend ». Assumer la maison qui sélectionne, crée le rituel et distribue en exclusivité en France | Marque | Très élevé | 2 h |
 | 6 | **Avis Judge.me + vidéo Marie Claire aussi sur les fiches masques** (6 et 2 avis seulement ; la vidéo n'est que sur l'accueil, alors que beaucoup de visiteurs arrivent directement sur la fiche) | Conversion | Élevé | 2 h |
 | 7 | **Barre d'achat collante sur mobile** (sur la fiche produit, le 1er écran mobile n'affiche que la photo : ni prix, ni bouton) | UX mobile | Élevé | 1 h |
-| 8 | **Différencier Glam Cat et La Rêveuse** (contenu identique à 99 % → cannibalisation SEO) et **expliquer l'écart de prix par la rareté du Glam Cat** (badge « Édition rare ») | SEO/Conversion | Élevé | 3 h |
+| 8 | **Différencier Glam Cat et La Rêveuse** (contenu identique à 99 % → cannibalisation SEO) et **expliquer l'écart de prix par la rareté du Glam Cat** (badge « Édition exclusive ») | SEO/Conversion | Élevé | 3 h |
 | 9 | **Page À propos à reconstruire** (177 mots, aucune image, pas d'histoire) et lien « LA MAISON » du menu qui pointe vers l'accueil | Marque/E-E-A-T | Élevé | 3 h |
 | 10 | **Harmoniser les incohérences** : retours gratuits (fiche = FR/BE/CH/LU, CGV = France seule), norme EN 62471 (exigée dans la FAQ, absente de la fiche), longueurs d'onde (460 vs 465 nm, 520 vs 525 nm) | Confiance | Moyen | 1 h |
 
@@ -61,7 +61,7 @@ La cliente ne sait pas si elle achète à une marque ou à un revendeur : ce flo
   - le prix barré (249 €) doit être le **prix le plus bas pratiqué dans les 30 jours avant le début de la promotion** (art. L112-1-1 Code conso) : si le masque était bien à 249 € avant le lancement de l'offre, vous êtes en règle ;
   - **affichez la date de fin** : « Offre de Noël jusqu'au 24 décembre ». C'est une urgence réelle et honnête (l'inverse du minuteur de 15 minutes) et cela montre que le prix normal reste 249 € ;
   - **le 25 décembre**, retirez les prix barrés partout : fiches, collections, accueil, et aussi sur les Pearl (-10 % à -20 %), le coffret et le flux Google.
-- **Écart de prix Glam Cat / La Rêveuse** : la rareté du Glam Cat l'explique. Il faut maintenant **le dire** : badge « Édition rare » ou « Série limitée » sur le Glam Cat, et une phrase sur la fiche (« Le Glam Cat est produit en petites séries… »). Si le stock est vraiment bas, « Plus que X exemplaires » est permis **à condition que ce soit vrai**.
+- **Écart de prix Glam Cat / La Rêveuse** : la rareté du Glam Cat l'explique. Il faut maintenant **le dire** : badge « Édition exclusive » ou « Série limitée » sur le Glam Cat, et une phrase sur la fiche (« Le Glam Cat est produit en petites séries… »). Si le stock est vraiment bas, « Plus que X exemplaires » est permis **à condition que ce soit vrai**.
 - Les prix à centimes (174,30 €, 161,85 €) font calcul de remise. Pour une prochaine opération, préférez des prix ronds (179 €, 169 €) ou une mécanique sans pourcentage (coffret Pearl offert).
 - Format du prix : **« €174,30 » → « 174,30 € »** (format français, réglage de la langue/devise dans Shopify).
 
@@ -139,7 +139,7 @@ La cliente ne sait pas si elle achète à une marque ou à un revendeur : ce flo
 - **« Technologie professionnelle 3 longueurs d'onde + infrarouge »** alors que toute la communication parle de **7 couleurs** : le visiteur peut croire à une contradiction. → « 7 programmes de lumière · 3 longueurs d'onde + infrarouge 850 nm ».
 - « Résultats visibles dès 4 semaines » : bon, à rapprocher d'un avis client.
 - **Ordre conseillé sous le bouton** : 1) vidéo Marie Claire 30 s, 2) avis clientes, 3) « Pourquoi Onëra » (design, rituel, garantie 2 ans, service client en France, exclusivité France), 4) tableau des lumières, 5) caractéristiques techniques, 6) FAQ produit (5 questions : contre-indications, peau sensible, durée de batterie, yeux, différence avec un institut).
-- **Différencier les deux fiches** (anti-duplication) : titre, méta-description, paragraphe d'ouverture, photos et storytelling propres à chacune (Glam Cat = **édition rare**, audace, objet statement noir et or ; La Rêveuse = douceur, floral, cocon parme). Vous ne pouvez pas renommer les produits, mais le texte de la fiche, la méta-description et le title SEO sont à vous.
+- **Différencier les deux fiches** (anti-duplication) : titre, méta-description, paragraphe d'ouverture, photos et storytelling propres à chacune (Glam Cat = **édition exclusive**, audace, objet statement noir et or ; La Rêveuse = douceur, floral, cocon parme). Vous ne pouvez pas renommer les produits, mais le texte de la fiche, la méta-description et le title SEO sont à vous.
 - Corriger les incohérences de longueurs d'onde (bleu 465 nm vs 460 nm dans les combinaisons ; vert 525 vs 520).
 - Ajouter **EN 62471** si certifié, et préciser « Non dispositif médical ».
 - Retours : harmoniser avec les CGV et clarifier (ou assouplir) la clause « non ouvert ».

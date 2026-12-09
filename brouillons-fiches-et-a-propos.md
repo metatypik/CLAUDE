@@ -7,28 +7,28 @@ Règles respectées : aucun changement de nom de produit, aucune mention « con�
 
 ---
 
-## 1. Glam Cat — l'édition rare
+## 1. Glam Cat — l'édition exclusive
 
-**Title SEO** (57 car.)
-> Masque LED visage Glam Cat, édition rare | Maison Onëra
+**Title SEO** (60 car.)
+> Masque LED visage Glam Cat, édition exclusive | Maison Onëra
 
-**Méta-description** (152 car.)
-> Le Glam Cat, masque LED noir et or en édition rare : 7 programmes de lumière et infrarouge 850 nm pour un rituel d'institut chez vous. Garantie 2 ans.
+**Méta-description** (155 car.)
+> Le Glam Cat, masque LED noir et or en édition exclusive : 7 programmes de lumière et infrarouge 850 nm pour un rituel d'institut chez vous. Garantie 2 ans.
 
 **Badge** (au-dessus du titre)
-> Édition rare
+> Édition exclusive
 
 **Ligne sous le titre** (remplace « Technologie professionnelle 3 longueurs d'onde… »)
-> 7 programmes de lumière · infrarouge 850 nm · édition rare
+> 7 programmes de lumière · infrarouge 850 nm · édition exclusive
 
 **Introduction**
-> Noir profond, papillons et volutes dorés : le Glam Cat est un objet que l'on ne range pas. Produit en petites séries, il est le plus rare de nos deux masques et le plus affirmé.
+> Noir profond, papillons et volutes dorés : le Glam Cat est un objet que l'on ne range pas. Proposé en édition exclusive et produit en petites séries, c'est le plus affirmé de nos deux masques.
 >
 > Sous le décor, la même exigence de soin : trois longueurs d'onde (rouge 630 nm, bleu 465 nm, vert 525 nm) et le proche infrarouge 850 nm, combinés en sept programmes pour répondre à ce dont votre peau a besoin, jour après jour.
 >
 > Pour celles qui veulent que leur rituel leur ressemble : audacieux, élégant, rien qu'à elles.
 
-**Encadré « Pourquoi il est rare »** (court, sous le bouton ou dans la galerie)
+**Encadré « Une édition exclusive »** (court, sous le bouton ou dans la galerie)
 > Le Glam Cat est produit en quantités limitées, pour son décor doré travaillé. Quand une série est épuisée, le délai de réassort peut être long.
 
 *(Uniquement si c'est exact. Si le stock est vraiment bas, on peut afficher « Plus que X exemplaires », branché sur le vrai stock, jamais un chiffre fixe.)*
@@ -36,17 +36,17 @@ Règles respectées : aucun changement de nom de produit, aucune mention « con�
 **Bloc « Glam Cat ou La Rêveuse ? »** (identique sur les deux fiches et sur la collection)
 > **Même technologie, deux personnalités.**
 > Les deux masques offrent exactement les mêmes 7 programmes, la même puissance et la même garantie de 2 ans. Seul le style change :
-> - **Glam Cat** : noir et or, papillons, édition rare. Pour un rituel qui s'affiche.
+> - **Glam Cat** : noir et or, papillons, édition exclusive. Pour un rituel qui s'affiche.
 > - **La Rêveuse** : parme poudré, floral gravé. Pour un rituel tout en douceur.
 
 ---
 
 ## 2. La Rêveuse — la douceur
 
-**Title SEO** (58 car.)
+**Title SEO** (60 car.)
 > Masque LED visage La Rêveuse, parme et floral | Maison Onëra
 
-**Méta-description** (150 car.)
+**Méta-description** (142 car.)
 > La Rêveuse, masque LED parme aux motifs floraux : 7 programmes de lumière et infrarouge 850 nm pour un rituel doux, chez vous. Garantie 2 ans.
 
 **Ligne sous le titre**
@@ -65,11 +65,11 @@ Règles respectées : aucun changement de nom de produit, aucune mention « con�
 
 ## 3. Page À propos (nouvelle version)
 
-**Title SEO** (55 car.)
+**Title SEO** (58 car.)
 > La Maison | Maison Onëra, rituels de beauté par la lumière
 
-**Méta-description** (154 car.)
-> Maison Onëra sélectionne et distribue en exclusivité en France des soins et technologies de beauté d'exception, réunis dans un seul rituel : le Rituel Onëra.
+**Méta-description** (140 car.)
+> Maison Onëra sélectionne et distribue en exclusivité en France des soins et technologies de beauté d'exception, réunis dans le Rituel Onëra.
 
 **H1**
 > La lumière se révèle.
