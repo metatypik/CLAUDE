@@ -12,19 +12,19 @@ Règles respectées : aucun changement de nom de produit, aucune mention « con�
 **Title SEO** (60 car.)
 > Masque LED visage Glam Cat, édition exclusive | Maison Onëra
 
-**Méta-description** (155 car.)
-> Le Glam Cat, masque LED noir et or en édition exclusive : 7 programmes de lumière et infrarouge 850 nm pour un rituel d'institut chez vous. Garantie 2 ans.
+**Méta-description** (151 car.)
+> Le Glam Cat, masque LED visage noir et or en édition exclusive. Éclat, fermeté, peau apaisée : le rituel lumière d'institut, chez vous. Garantie 2 ans.
 
 **Badge** (au-dessus du titre)
 > Édition exclusive
 
 **Ligne sous le titre** (remplace « Technologie professionnelle 3 longueurs d'onde… »)
-> 7 programmes de lumière · infrarouge 850 nm · édition exclusive
+> Édition exclusive · Le soin d'institut, chez vous
 
 **Introduction**
 > Noir profond, papillons et volutes dorés : le Glam Cat est un objet que l'on ne range pas. Proposé en édition exclusive et produit en petites séries, c'est le plus affirmé de nos deux masques.
 >
-> Sous le décor, la même exigence de soin : trois longueurs d'onde (rouge 630 nm, bleu 465 nm, vert 525 nm) et le proche infrarouge 850 nm, combinés en sept programmes pour répondre à ce dont votre peau a besoin, jour après jour.
+> Sous le décor, un soin complet : la lumière rouge pour la fermeté, la bleue pour une peau plus nette, l'infrarouge pour une régénération en profondeur. Chaque soir, vous choisissez la lumière dont votre peau a besoin.
 >
 > Pour celles qui veulent que leur rituel leur ressemble : audacieux, élégant, rien qu'à elles.
 
@@ -35,7 +35,7 @@ Règles respectées : aucun changement de nom de produit, aucune mention « con�
 
 **Bloc « Glam Cat ou La Rêveuse ? »** (identique sur les deux fiches et sur la collection)
 > **Même technologie, deux personnalités.**
-> Les deux masques offrent exactement les mêmes 7 programmes, la même puissance et la même garantie de 2 ans. Seul le style change :
+> Les deux masques offrent exactement le même soin : les mêmes lumières, la même puissance, la même garantie de 2 ans. Seul le style change :
 > - **Glam Cat** : noir et or, papillons, édition exclusive. Pour un rituel qui s'affiche.
 > - **La Rêveuse** : parme poudré, floral gravé. Pour un rituel tout en douceur.
 
@@ -46,16 +46,16 @@ Règles respectées : aucun changement de nom de produit, aucune mention « con�
 **Title SEO** (60 car.)
 > Masque LED visage La Rêveuse, parme et floral | Maison Onëra
 
-**Méta-description** (142 car.)
-> La Rêveuse, masque LED parme aux motifs floraux : 7 programmes de lumière et infrarouge 850 nm pour un rituel doux, chez vous. Garantie 2 ans.
+**Méta-description** (148 car.)
+> La Rêveuse, masque LED visage parme aux motifs floraux. Éclat, fermeté, peau apaisée : un rituel lumière tout en douceur, chez vous. Garantie 2 ans.
 
 **Ligne sous le titre**
-> 7 programmes de lumière · infrarouge 850 nm · parme poudré
+> Parme poudré · Le soin d'institut, chez vous
 
 **Introduction**
 > Un parme poudré, des fleurs délicatement gravées : La Rêveuse a été choisie pour celles qui voient leur soin comme un moment de calme, une parenthèse rien qu'à soi.
 >
-> Elle réunit trois longueurs d'onde (rouge 630 nm, bleu 465 nm, vert 525 nm) et le proche infrarouge 850 nm, en sept programmes à choisir selon l'humeur et les besoins de votre peau.
+> Rouge pour la fermeté, bleu pour une peau plus nette, infrarouge pour une régénération en profondeur : chaque soir, vous choisissez la lumière qui vous fait du bien, selon l'humeur et les besoins de votre peau.
 >
 > Un objet doux, que l'on a plaisir à retrouver, et qui trouve naturellement sa place sur une coiffeuse.
 
